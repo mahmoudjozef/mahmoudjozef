@@ -8,6 +8,19 @@
   <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&color=00B4DB&width=650&lines=Junior+Flutter+Developer+📱;Flutter+%26+Dart+Developer;UI%2FUX+Designer+🎨;Graphic+Designer+🖌️;Building+Modern+Mobile+Apps+🚀;Always+Learning+%26+Building+🚀" />
 </p>
 
+<!-- Portfolio Website CTA (Animated + Button) -->
+<div align="center">
+  <a href="https://portfolio-web-eight-black.vercel.app/?v=3" target="_blank">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=520&lines=%F0%9F%8C%90+Portfolio+Website+%E2%86%92+Explore+Now;%E2%9C%A8+View+My+Flutter+Apps+%26+UI%2FUX+Work" alt="Portfolio Website Animated Link" />
+  </a>
+  <br>
+  <a href="https://portfolio-web-eight-black.vercel.app/?v=3" target="_blank">
+    <img src="https://img.shields.io/badge/PORTFOLIO_WEBSITE-Open_Live_Site-00B4DB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
+  </a>
+</div>
+
+<br>
+
 <!-- Decorative divider -->
 <div align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
@@ -122,6 +135,10 @@
   Building mobile applications using Flutter, Dart, Firebase, APIs, state management, and modern UI/UX principles.
 </p>
 
+<p align="center">
+  <a href="https://portfolio-web-eight-black.vercel.app/?v=3" target="_blank">🌐 Portfolio Website</a>
+</p>
+
 <br>
 
 <!-- ================= GITHUB STATS ================= -->
@@ -188,6 +205,10 @@
 
 <div align="center">
 
+  <a href="https://portfolio-web-eight-black.vercel.app/?v=3" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio_Website-00B4DB?style=for-the-badge&logo=vercel&logoColor=white" />
+  </a>
+
   <a href="https://www.linkedin.com/in/mahmoud-youssef-425b6935b/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
@@ -199,19 +220,6 @@
 </div>
 
 <br>
-
-<!-- Decorative divider -->
-<div align="center">
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
-</div>
-
-<!-- ================= PROFILE STATS ================= -->
-
-## 👨🏻‍💻 Views and Followers
-
-<a href="https://github.com/mahmoudjozef?tab=followers">
-  <img src="https://img.shields.io/github/followers/mahmoudjozef?label=Followers&style=social" alt="GitHub Badge">
-</a>
 
 <!-- Closing typing animation -->
 <h3 align="center">
