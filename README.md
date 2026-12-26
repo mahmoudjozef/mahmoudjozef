@@ -8,23 +8,6 @@
   <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&color=00B4DB&width=650&lines=Junior+Flutter+Developer+📱;Flutter+%26+Dart+Developer;UI%2FUX+Designer+🎨;Graphic+Designer+🖌️;Building+Modern+Mobile+Apps+🚀;Always+Learning+%26+Building+🚀" />
 </p>
 
-<!-- Bold & Animated Portfolio Website Block -->
-<div align="center">
-  <a href="https://portfolio-web-eight-black.vercel.app/?v=3" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=34&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&height=65&lines=%F0%9F%8C%90+Portfolio+Website+%E2%86%92;%E2%9C%A8+Portfolio+Website+%F0%9F%9A%80" alt="Portfolio Website Animated Title" />
-  </a>
-  <h1>
-    <a href="https://portfolio-web-eight-black.vercel.app/?v=3" target="_blank">
-      🔗 Portfolio Website — Visit Live Site
-    </a>
-  </h1>
-  <a href="https://portfolio-web-eight-black.vercel.app/?v=3" target="_blank">
-    <img src="https://img.shields.io/badge/PORTFOLIO_WEBSITE-Open_Live_Site-00B4DB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
-  </a>
-</div>
-
-<br>
-
 <!-- Decorative divider -->
 <div align="center">
   <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" />
@@ -60,6 +43,24 @@
 
 <p>
   🚀 Open to Junior Flutter Developer, UI/UX Design, Graphic Design, Internship, and learning opportunities.
+</p>
+
+<!-- ================= MY WEBSITE ================= -->
+
+<h2>
+  <img src="https://media.giphy.com/media/qgQUggACNaPVa/giphy.gif" width="40">
+  <span style="color: #00B4DB;">My Website</span>
+</h2>
+
+<p>
+  🌐 <b>Portfolio Website:</b>
+  <a href="https://portfolio-web-eight-black.vercel.app/?v=3" target="_blank"><b>https://portfolio-web-eight-black.vercel.app/?v=3</b></a>
+</p>
+
+<p>
+  <a href="https://portfolio-web-eight-black.vercel.app/?v=3" target="_blank">
+    <img src="https://img.shields.io/badge/MY_WEBSITE-Visit_Portfolio-00B4DB?style=for-the-badge&logo=vercel&logoColor=white" height="42" alt="My Website" />
+  </a>
 </p>
 
 <br>
