@@ -8,12 +8,16 @@
   <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&pause=1000&center=true&vCenter=true&color=00B4DB&width=650&lines=Junior+Flutter+Developer+📱;Flutter+%26+Dart+Developer;UI%2FUX+Designer+🎨;Graphic+Designer+🖌️;Building+Modern+Mobile+Apps+🚀;Always+Learning+%26+Building+🚀" />
 </p>
 
-<!-- Portfolio Website CTA (Animated + Button) -->
+<!-- Bold & Animated Portfolio Website Block -->
 <div align="center">
   <a href="https://portfolio-web-eight-black.vercel.app/?v=3" target="_blank">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&width=520&lines=%F0%9F%8C%90+Portfolio+Website+%E2%86%92+Explore+Now;%E2%9C%A8+View+My+Flutter+Apps+%26+UI%2FUX+Work" alt="Portfolio Website Animated Link" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=34&pause=1200&color=38BDF8&center=true&vCenter=true&width=720&height=65&lines=%F0%9F%8C%90+Portfolio+Website+%E2%86%92;%E2%9C%A8+Portfolio+Website+%F0%9F%9A%80" alt="Portfolio Website Animated Title" />
   </a>
-  <br>
+  <h1>
+    <a href="https://portfolio-web-eight-black.vercel.app/?v=3" target="_blank">
+      🔗 Portfolio Website — Visit Live Site
+    </a>
+  </h1>
   <a href="https://portfolio-web-eight-black.vercel.app/?v=3" target="_blank">
     <img src="https://img.shields.io/badge/PORTFOLIO_WEBSITE-Open_Live_Site-00B4DB?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio Website" />
   </a>
